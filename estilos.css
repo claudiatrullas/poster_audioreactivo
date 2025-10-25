@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+:root {
+  --fondo: #ffffff;
+  --texto: #ff0ad6;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+}
+
+.tarjeta {
+  width: 100vw;
+  height: 100vh;
+  background: rgb(42, 244, 255);
+  overflow: hidden;
+}
+
+#barra-controles {
+  display: flex;
+  gap: .5rem;
+  margin: 1em;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+button {
+  padding: .6rem .9rem;
+  border-radius: 10px;
+  border: 1px solid #ff009d;
+  background: hsl(46, 100%, 50%);
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: hsl(46, 100%, 60%);
+}
+
+#contenedor-p5 {
+  width: 100%;
+  height: calc(100vh - 130px);
+}
+
+h1 {
+  text-align: center;
+  font-size: 3em;
+  margin: 0.5em auto;
+}
+
+#estadoGrabar {
+  font-weight: bold;
+  color: red;
+}
